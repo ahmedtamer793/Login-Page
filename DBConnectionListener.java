@@ -12,7 +12,7 @@ public class DBConnectionListener implements ServletContextListener{
         try {
             Class.forName("oracle.jdbc.OracleDriver");
             Connection con = DriverManager.getConnection(
-                    "jdbc:oracle:thin:@localhost:1521:FREE", "system", "4596410");
+                    "jdbc:oracle:thin:@localhost:1521:FREE", "username", "pass");
             ServletContext context = sce.getServletContext();
             context.setAttribute("dbConnection", con);
 
